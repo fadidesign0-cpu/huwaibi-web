@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* HUWAIBI Brand Design System - EINFACH SAUBER */
+
+@layer base {
+  :root {
+    /* HUWAIBI Lime-Green Color Palette - Fresh & Vibrant */
+    --primary: 66 70% 55%; /* Lime Yellow-Green from Logo */
+    --primary-foreground: 66 15% 15%; /* Dark text on primary */
+    
+    --secondary: 66 30% 95%; /* Very light lime for backgrounds */
+    --secondary-foreground: 66 15% 20%;
+    
+    --accent: 42 90% 55%; /* Golden Yellow for notifications */
+    --accent-foreground: 42 15% 15%;
+    
+    /* Neutral tones */
+    --neutral: 66 8% 40%; /* Gray-green for secondary text */
+    --neutral-light: 66 8% 65%;
+    
+    /* System colors */
+    --background: 0 0% 100%; /* Pure White */
+    --foreground: 66 15% 20%; /* Dark greenish for text */
+    
+    --card: 0 0% 100%;
+    --card-foreground: 66 15% 20%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 66 15% 20%;
+    
+    --muted: 66 30% 96%; /* Very light lime */
+    --muted-foreground: 66 8% 45%;
+    
+    --border: 66 15% 85%; /* Light borders */
+    --input: 66 20% 94%;
+    --ring: 66 70% 55%; /* Lime ring */
+    
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* HUWAIBI Lime Design System */
+    --gradient-hero: linear-gradient(135deg, hsl(66 70% 92%), hsl(0 0% 100%));
+    --gradient-primary: linear-gradient(135deg, hsl(66 70% 55%), hsl(66 70% 65%));
+    --gradient-accent: linear-gradient(135deg, hsl(42 90% 55%), hsl(42 90% 65%));
+    --gradient-soft: linear-gradient(180deg, hsl(66 30% 96% / 0.5), transparent);
+    --gradient-navbar: linear-gradient(135deg, hsl(0 0% 100% / 0.98), hsl(66 70% 98%));
+    --gradient-hero-overlay: linear-gradient(135deg, hsl(66 20% 15% / 0.85), hsl(66 30% 25% / 0.6));
+    
+    --shadow-soft: 0 4px 16px hsl(66 70% 55% / 0.15);
+    --shadow-card: 0 2px 8px hsl(0 0% 0% / 0.08);
+    --shadow-button: 0 4px 12px hsl(66 70% 55% / 0.3);
+    --shadow-natural: 0 4px 16px hsl(66 70% 55% / 0.2);
+    --shadow-logo: 0 8px 24px hsl(66 70% 55% / 0.3);
+    --shadow-logo-hover: 0 12px 32px hsl(66 70% 55% / 0.4);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-logo: transform 0.18s ease-out, box-shadow 0.18s ease-out;
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* HUWAIBI Dark Mode - Lime Theme */
+    --background: 66 15% 8%; /* Very dark greenish */
+    --foreground: 66 20% 95%; /* Light greenish white */
+    
+    --card: 66 15% 12%;
+    --card-foreground: 66 20% 96%;
+    
+    --popover: 66 15% 10%;
+    --popover-foreground: 66 20% 98%;
+    
+    /* Primary في Dark Mode */
+    --primary: 66 70% 65%; /* Brighter lime */
+    --primary-foreground: 66 15% 10%;
+    
+    /* Secondary في Dark Mode */
+    --secondary: 66 20% 18%; /* Dark lime */
+    --secondary-foreground: 66 20% 96%;
+    
+    /* Accent */
+    --accent: 42 85% 60%; /* Brighter golden yellow */
+    --accent-foreground: 42 15% 10%;
+    
+    /* Neutral tones */
+    --neutral: 66 10% 55%;
+    --neutral-light: 66 10% 70%;
+    
+    /* Muted Elements */
+    --muted: 66 15% 16%;
+    --muted-foreground: 66 10% 70%;
+    
+    /* Borders & Inputs */
+    --border: 66 15% 22%;
+    --input: 66 15% 16%;
+    --ring: 66 70% 65%;
+    
+    /* Destructive */
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Sidebar في Dark Mode */
+    --sidebar-background: 66 15% 8%;
+    --sidebar-foreground: 66 20% 95%;
+    --sidebar-primary: 66 70% 65%;
+    --sidebar-primary-foreground: 66 15% 10%;
+    --sidebar-accent: 66 15% 14%;
+    --sidebar-accent-foreground: 66 70% 65%;
+    --sidebar-border: 66 15% 20%;
+    --sidebar-ring: 66 70% 65%;
+    
+    /* Updated gradients for dark mode */
+    --gradient-hero-overlay: linear-gradient(135deg, hsl(66 20% 8% / 0.9), hsl(66 30% 20% / 0.5));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Smooth Scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Offset للـ sticky navbar */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+}

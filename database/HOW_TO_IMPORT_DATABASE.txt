@@ -1,0 +1,4 @@
+To import the database:
+1. Create a new PostgreSQL database (for example in Supabase or local Postgres).
+2. Run each SQL file in the /database folder in order (001_... to 009_...).
+3. This will create all required tables, roles, and systems for the project.
